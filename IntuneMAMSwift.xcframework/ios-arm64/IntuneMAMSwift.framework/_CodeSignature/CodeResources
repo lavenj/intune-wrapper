@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/IntuneMAM-Swift.h</key>
 		<data>
-		GcQYnSeKuZLWadeX2D510F/NkGs=
+		Lwip9kdO0G3EvqYVoQoqz61jCKg=
 		</data>
 		<key>Headers/IntuneMAM.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Headers/IntuneMAMEnrollmentManager.h</key>
 		<data>
-		NrENydW/R1aLZh8b+IHLCfHaTq8=
+		X3hiXruSdGNBxjDnkp8tsN6QeqI=
 		</data>
 		<key>Headers/IntuneMAMEnrollmentStatus.h</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>Headers/IntuneMAMPolicy.h</key>
 		<data>
-		mamOe33PBn1vWG29J9fUpxBICjU=
+		TTqvKrRJ4I1tQzQxTzUZBs7Q7nA=
 		</data>
 		<key>Headers/IntuneMAMPolicyDelegate.h</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>Headers/IntuneMAMPolicyManager.h</key>
 		<data>
-		NwwazZ/LagNMIENlnMefpS9qGd4=
+		k7zqi9y6N9xZPXYzqkehQbS0kXA=
 		</data>
 		<key>Headers/IntuneMAMSettings.h</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		tCK30AaPXZxTJQDvVahoRZG76vI=
+		rLSJKsIOgVBKDfhVAc9N5+KcQAM=
 		</data>
 		<key>IntuneMAMResources.bundle/ActivityAlertViewController.nib</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>IntuneMAMResources.bundle/Assets.car</key>
 		<data>
-		rQy44InGj8unNvZgnIZwz4wpRSc=
+		kPH5b8JiyOES+yBGSVVpIjvzXO8=
 		</data>
 		<key>IntuneMAMResources.bundle/AuthViewController_iPad.nib</key>
 		<data>
@@ -163,7 +163,7 @@
 		</data>
 		<key>IntuneMAMResources.bundle/Info.plist</key>
 		<data>
-		QdfGjaIUr6Nhs40FP7xYPLwlOQ8=
+		jGdlsrn+9Ku8jv3/VqxZ0YQesz8=
 		</data>
 		<key>IntuneMAMResources.bundle/MTDComplianceViewController.nib</key>
 		<data>
@@ -199,7 +199,7 @@
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		1WmTN8ZG2aA7wz2UUleomiJbvFg=
+		s+JScUTeJ8q7xtjWrYojJBlD6xI=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -207,21 +207,21 @@
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		q1TaDp6+pfVKhSVbwRLJNzrjgOI=
+		g3a/zggSHTtzL1xGo9X14/A0xQ0=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		/YsJPFNOYrPmVi4qhY/JRmFArZA=
+		eq+ZA3cTxiytkbuKf7jwLCZgQVI=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeSignature</key>
 		<data>
-		iM0zHgwkz5TYHBldYwe0wsd7U0Y=
+		Q5ahmGX3t64xCDL5VFWVw4KB9x4=
 		</data>
 		<key>IntuneMAMResources.bundle/cs.lproj/AppRestrictions.strings</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			bzZEE/7oggR/8flRyXMdELwUzn4=
+			XA9XYQfYNXZBhmHlg7EMKR8mM0Q=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -239,7 +239,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xVx98Mis4Tn6IcwXJfQqgWaOWL4=
+			GMFgsPWWbVdrLbU5DdrWWfJKaH8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -257,7 +257,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			m4RSDPLqhBPL469VeSWSIu126pQ=
+			lQeQPjAlODH/rNDbo8/4l8c/EEQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -275,7 +275,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			oG4k+qiqApbCJz50YougFwE13mI=
+			1MCoDUtPxcH7IBU/8eLkcQsAYM0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -293,7 +293,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			0l4/EijLB/h0XlhkDhOPKVBtAKM=
+			ZSjW1rg9wki6LWC0aPCBeW7zldc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -311,7 +311,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			rdvGgDFWcVyB0rVWZImbXiRFsIE=
+			dDtIpWbxqvSbfG0bdgzJ0ar/KjY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -329,7 +329,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ZKqVvS1eaxStv9mM47ilMjmeN8I=
+			7xBf0v+2Lo3RYBGB54Ba5MqTx1M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -347,7 +347,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Zg2hpJO9YROI46lwWt9sRHqH1Gs=
+			oowFcU2hUuzl3TlIcXQLNfbVlzg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -365,7 +365,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1ysqoofu5FOjzxBdHdKaXt1Pdto=
+			07f6svEEPq3R4ZT3MOPW8eVEDKo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -383,7 +383,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			RAYm4GxDaRHT6jkhhVRbp/yN9VU=
+			sz+GBLTL67BZWFu9sPoWKV8Scq8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -401,7 +401,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			tLw8pc7ixs3M6oO0C2K54MGdBWk=
+			2VtAkIy1LZROqhKOd4BHcqZf7MQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -419,7 +419,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			cJ7Pr3bTAj4dIPD8VnDayvE/ZZk=
+			ZcPuXNEqJmfBYRtVid5FfheH4j8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -437,7 +437,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wvqT3rsmPMdMIaV2VOQ+KY2jTu0=
+			QxgTO7CZBwb56A0MnssIJaMSll0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -455,7 +455,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			H4+DGTjB/ljxRoZbz3ZMFVgOuMI=
+			zcY+2eS+bBLTKzkhPpu2RE6o+Jw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -471,13 +471,13 @@
 		</dict>
 		<key>IntuneMAMResources.bundle/mappingTable.plist</key>
 		<data>
-		Oo18ozc4hmhl61jULEQTedctruI=
+		ccffeOLkVTBiEXUkgo8vmbuCzd8=
 		</data>
 		<key>IntuneMAMResources.bundle/nb.lproj/AppRestrictions.strings</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			X5EblvYVVvPW8N1jbfUNEWTopH4=
+			m70pm5nJdP6qGHmA9PrFq8l5ENs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -495,7 +495,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vsQnme9fwMhP6yLVx8BsLGYlMhk=
+			k4Ixl+FyUfQ5DxtV9hagnJlWTDQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -513,7 +513,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NhzrHNRTFF/UZOjNlM/M5uO4YYA=
+			DhIrHy/HdEPmzGtRaebRCzaG6C4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -531,7 +531,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YTtU/s6i/2bPz6zZNmQIC+JskRw=
+			jX1XOgO2YFb01tjz/UGVCC1s/70=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -549,7 +549,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qbm30s4Zsq5nnc1PEY+a5a6gFUw=
+			HCsJN7KNdSdEHJeVPbXSXOFsLFQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -567,7 +567,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			0RmR8OQcTy9pnSgMRm8BBvP0Zic=
+			HH6w/tO/lS7/t9V50DW2leEAY2I=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -585,7 +585,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			TEoaxsq4XzRbYXWC3kbbUilleV0=
+			qelqKdXemkQs02DL55lTsAp4FtI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -603,7 +603,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mNRlB+ouyEXdO36fy1DHyoNXRPI=
+			7FqPpJhTFirhVILyBeu8Y3I7k7E=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -621,7 +621,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8rXZGUjqvMCuqLpRUgf3Uj98eEQ=
+			KVOogWpj5+UP7FY2J6xwBMknIik=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -639,7 +639,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			D48fEmkXBIFo5lpmDTRf1Jd98Ug=
+			kowWBXKlWqldmc51/MmYoZWuqig=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -657,7 +657,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			UcE5ci70NufcGEOOVBoLZZWONHg=
+			cmMNFKCHlZzLrcWUTxjdi9tUf2w=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -675,7 +675,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			IpQWLQAzEqvIe5vvOiaLKUy5lIo=
+			yNODViWAzktlLF1mYB67ImH5JTc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -693,7 +693,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XcYM5z9mmTzNkdxua2vfUSVZDAw=
+			OzrIGrA6vzzh+cecTVmQ9TMLAAE=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -709,27 +709,31 @@
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		6GKeIKqJY2l0yZCO6vz66+gPy3s=
+		YfoXNYOb1GLcaQGnP02cypJIdio=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		GZcNDzzsCMd96qnEjjlxxhJqBO0=
+		8/eiFXvNn/IHcgkEyW7dCwrtOHo=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		/uPJym4PZvyTQrfDPb4rM3KJ7Zs=
+		0c2ogrE0laGz+FN0/++uPQPvZ/M=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		GZcNDzzsCMd96qnEjjlxxhJqBO0=
+		8/eiFXvNn/IHcgkEyW7dCwrtOHo=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		8V5N3kLgNG9umsQA905nWJePNwc=
+		8P0yxANf0ZTdxBUj2rE4XQD3qbE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		qiTCPbknJS42NBuXrJbqizN6Jtg=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		stbzP9w4hLzv+ToOUa5H7ZEeIAU=
 		</data>
 		<key>ThirdPartyNotices.txt</key>
 		<data>
@@ -742,7 +746,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ommaiDL0I4E++Q8bo4f/zz/xnFhrgvRpQK9cZR+r5pY=
+			z/IWO42LywCAT0GTcuYqHENuzouwx2FKDY76xy+8uGc=
 			</data>
 		</dict>
 		<key>Headers/IntuneMAM.h</key>
@@ -819,7 +823,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i30Erncz52+sKen5cuLBGYR+k5afZXKwvN29iMZcs38=
+			819jc8p7LQMPc/wVMRrEA9ZsXRPKIaJ4a8G/5k8UAAM=
 			</data>
 		</dict>
 		<key>Headers/IntuneMAMEnrollmentStatus.h</key>
@@ -861,7 +865,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BmYDi3n7MuyAzv9IhxkhI8AjftZ20xdww8gxh3uENj0=
+			Vuw+Ce5mXB0xF55jp5kKTn7mkod1WApIM1ibSgbrZRM=
 			</data>
 		</dict>
 		<key>Headers/IntuneMAMPolicyDelegate.h</key>
@@ -875,7 +879,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l86fmjswTVlEoTYRR11bKt9b4Ws3YyxgCbSeUO5DYJk=
+			ahhySwkkd9vE2uDJ1RxDE4sGAlkh6m3ig8SOo3fYVbE=
 			</data>
 		</dict>
 		<key>Headers/IntuneMAMSettings.h</key>
@@ -938,7 +942,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yjo8fP+p6QLI7MmLOjfyotCkuQ9ThVDtZwDPrkfV9sg=
+			qFuTA5SWpOjlBAn1MFxY52tiqDWsKHNJzEPcnU+XlnU=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/AuthViewController_iPad.nib</key>
@@ -1003,7 +1007,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XXD6BATbuDG5uad4mYV0wX24C09qq9Py7Gm+6mRQCdY=
+			mUIZv8Vy4lLJ1lRaaiUirZjYaHLIVC6FKUU62ETTpLk=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/MTDComplianceViewController.nib</key>
@@ -1066,7 +1070,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OwCy5Q9yLomMkx4kiNYy9czRtg6YWYpbh6bxgvK8E80=
+			CTqN6jsejnzGIyHtjPKoiD88QSLa3ycMqY1B0ofjyPA=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements</key>
@@ -1080,28 +1084,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZPfVG3fSWIZa2dTxEGk/lpp4O7svtn0aWcl29xzspwA=
+			gt40eTHS0IZPORDX/xTc062WhyyxSkIB2ColTcHqo3o=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vjImmH16lvYDTCidGOge9snpx5l0qS3raFx28epyDRA=
+			US8Kvaly9+UWTJUOv/RZE2j4Du8UAR35wme6ScjeetM=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeSignature</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ugRL6NNl7guvHrQzHmjhXmGtumblzhBlyY/OfIU4q0w=
+			o6jSADr59pN2USKOUx+lTvqFpfWn0+ta+ySKzfLu2jI=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/cs.lproj/AppRestrictions.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			euL9jmw3HSdv2pNemlOuQd9liGqfrs/CTiYzATDYExo=
+			wrYOFIxCQ6v5vU6pZYanx5CcxZpY2FYta5rXcD0hwhc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1119,7 +1123,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KwHEskxOOhDC99VUgDSZQpXXm0pzOdmI7JCg7eUkT74=
+			g7QmohzeRcJxTOn6j1NlJxdw5swIHyXjsonH6Gz1p/o=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1137,7 +1141,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C4aXDzySqoo0Pcs+7OXJfqjUH/hHROwZYGnUvtuTX2o=
+			iTq9Qi9BCbI+lWqo3TL6Nxg3rI3iMxnJNxFbMa/D4Pc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1155,7 +1159,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c9DzbpxrIYig7636C7+4+KN5A2JslEzSyRpELbx6udI=
+			8qXqDD6sadJR/ppe4CTmG6P/Juj1E2wFgr1yr9Xc5OA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1173,7 +1177,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YPjtBXpYWs4bXVWlLQHLUxn7pLm8mTtlXaAk+94qdnk=
+			WCNJwAvLrmWMBc3owLkIhFOeyUpUeZstC4yOMWQV5uw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1191,7 +1195,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VoCErcro5Qjezr9QPsXXPKry2aIQ3zKPTZeZMkGeu90=
+			nLkmtK0HE4M59izaSRQIvL8ysUIAvSwXzwAx7I4g2qM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1209,7 +1213,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3VGUf9ZqatoVGn4pqgj3p+WjUgiVn1F0Lqv8Li40lzM=
+			d9l1z+FSMPkxm2SkK9QxGdQmx/50qg70C5OFBSdRceM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1227,7 +1231,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			phC9XYzq2tAX4L9ygYOl+S48ZtLCsdG0VL0wbayktvE=
+			17QjUV6U+CAiTB621bkPr38nkukB7mRuXNXGo4nY+f0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1245,7 +1249,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LP0vgbJrDMQU1+BXLMVkfpXSjo9XMpWtqLjOw48mdBI=
+			WJPFyFdyR8FkZywM0qpD0DMyfajN4r9HDKJqpfsgQX4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1263,7 +1267,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bq22q0hN0J9FyusPCeldcmawSm81J1OaT7BTovvNYMA=
+			DtsEbHT8rfcwOC1kbQJqCuLvrID/wUOAZKYL988wGAg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1281,7 +1285,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VYXv/1ZS3tq0NOJNC+Cts+lAwD+IGPDMlq9K5oYNam0=
+			zEs8H3BIbkaL+tuq8JjXvUjJb1ZPS5cte9yg44EGx2k=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1299,7 +1303,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qvzT1vQ30c0LQI5/OhGMLa+CWeW/rkvlg4yi/K4XtzE=
+			CsUFNHsE7p6kw7BJAh/YMEix9arDjLUkMxDAm9KUm0g=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1317,7 +1321,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wlJzH75fH5l6I6sEt9iDYQz9mSsqUaHdU/NlCHNjfv4=
+			ECM/lv4NUGck5WAATpUxe+RxEDxCQBN6N11FWtR4Fn8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1335,7 +1339,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Um1DZlDOhGi9udaxkrtA80DORl8QYj8xqOsS21VofhY=
+			/WO99N3UhQkp5LFHTS9ufHurRHCKcNzEvA7x5budHY8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1353,14 +1357,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zr360qnhbHCFITt2qwfu+e1Cg27uHDxJTXknXaGKyh4=
+			V7hJjcmSYYKWhxFSA2+3lRMLUUg9JUW+EEgtvJnQDQ4=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/nb.lproj/AppRestrictions.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7fouJMfz6cMkbaZvG6GRk3T1kZKX7uN2Sm9gED74Q1Y=
+			xrfAxmCWXdtTqT1G2sqVWCwbYQTnVuV/orGW5ZaA5W4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1378,7 +1382,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+DP3weR5fTJW6Jf+DWffaYPocIgkCxJhmxgR3nyXyOQ=
+			Yu0HynRwOqrRFA8cNBAjC3m7JDvpjq/2MAZUNBynJc8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1396,7 +1400,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JcnkKYvqy5msqrS8FNFNsxKmL6o9VbgNky2WBiDhu2s=
+			uinqdnCC36LbNB3lPtsk9Qs6heIYWILRx/qg00fCO5k=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1414,7 +1418,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SqWfwGSr/x+lLespXCOyKYvK4sTcU5ARLpcEYLBvtW8=
+			XuadxHn5TyFUjY3oxmZ/CUpO1jRSvqEE7rBtItkiDBs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1432,7 +1436,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UsahQGYBUUV4rSxlmzj16iUr7HpXkeHHUNh5oMTcICs=
+			NpyVS7O2rumIhDX/VMlyTv5cdqEBW3+lVB9XTPC5gtc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1450,7 +1454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			puNiblVIhNhQFgHa1bto8Z2BCfz6NaXG4O8Gm6fqNHY=
+			AvjXuiIsRizDeLXss7MMd6cctbAEOfNGZWtAcgqywrY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1468,7 +1472,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lgPKLeFGsnZstLkzK1QBEA97fA2OGRpaLyalqbh3Rpc=
+			tS4PGnJJ+gQghwDUUPx7Q63lKzptx59qINCNGnRGb7I=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1486,7 +1490,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J+JfgmBCE7x0gkoR5ERc7PXSrzMdUg/HEu8WVC7vB00=
+			iZLy7Y24RR3watPJItS9ZngEI5UIxnTKUvC4KaswpRU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1504,7 +1508,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BhmfO+6g4doS4HRhi/B8b7P2tiqUnGjLIl6a1orunCU=
+			6kgu9Ou+k39tR26WfQeXKl586uwofe/BxiCV9aZ9HUU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1522,7 +1526,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gANK06AC766jdxaiVeiT1I7VaEJF5tXYh/O0QbVh8xA=
+			UESeCIRUnZNq1fCokqBhjCxO9Lgp7mSF3d1AosxeK54=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1540,7 +1544,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SZgE9DE9Czz7aPdWT5m0vwDx+ieyik3FZtDF+PGCUnI=
+			aPFf9MK6dxPZnfupYQR4P210S4J7KBpfEqGIB40k5sc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1558,7 +1562,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGiOn3UyTT39BRcQbUoeI53BSOCRCKJvuYECKIvjH7o=
+			7Bt8vjv57Rvq+0mF9yz1LoSmJUpvfya+LG0lPGwizjA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1576,7 +1580,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xjT1a+IslbG5NfDD2oNH6pd6CkauU5rPqhtL5IhldV0=
+			Sas1Uyd31+7iNPA4vwBh2660Q7GjjT3FDpvJj9tCcB4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1594,35 +1598,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zqvOJ/VeHfjeRxQA7pp8mKdRlkpyY8htXHRf56YnYGc=
+			MgvzOftwcO5IowFrSR+YB1wbXdB+9hILocnZWQXi+A4=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RrlsEyELcFvdvAs7zJBmNyZQOUO50KmY+Ajgaba7T3I=
+			LnX3TDATDjhfO5nH/x7f+AqKhl5GwoTaN0YyfyK9FWs=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2juOGLd972xxyg6C5RazI6JAWwpg9JR9oAUlFEV4emw=
+			GwWzx5Fmo2i2n4aDg8VXSfKKm0JFe5UAvnxkWb4Yl5Q=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RrlsEyELcFvdvAs7zJBmNyZQOUO50KmY+Ajgaba7T3I=
+			LnX3TDATDjhfO5nH/x7f+AqKhl5GwoTaN0YyfyK9FWs=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Iq1i0IYx34ok6uiG937iRvweU6APH1WPT8dAO1pbKcM=
+			bUpysCcRAJ8WThnS9KUCZ2m9NS93EbRJqScG2fRtWlA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -1630,6 +1634,13 @@
 			<key>hash2</key>
 			<data>
 			AsXah0fSzNN+kKy4ShRMOz7EMdibVd6vrY2uZg6yBHg=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/LDmpnRI+6mTcM5yB3j0NKBkJr9O7loZemNfv+8/qkY=
 			</data>
 		</dict>
 		<key>ThirdPartyNotices.txt</key>
