@@ -16,7 +16,8 @@ typedef NS_ENUM(NSInteger, IntuneMAMSaveLocation)
     IntuneMAMSaveLocationLocalDrive = 1<<5,
     IntuneMAMSaveLocationCameraRoll = 1<<6,
     IntuneMAMSaveLocationAccountDocument = 1<<7, // When the location is not listed in this enum but is accessed with a managed account, use this value
-
+    IntuneMAMSaveLocationIManage = 1<<8,
+    IntuneMAMSaveLocationEgnyte = 1<<9
 };
 
 typedef NS_ENUM(NSInteger, IntuneMAMOpenLocation)
@@ -28,6 +29,9 @@ typedef NS_ENUM(NSInteger, IntuneMAMOpenLocation)
     IntuneMAMOpenLocationLocalStorage = 1<<3,
     IntuneMAMOpenLocationPhotos = 1<<4,
     IntuneMAMOpenLocationAccountDocument = 1<<5, // When opening a document that has a managed account identity or the location is not listed in this enum but is accessed with a managed account, use this value
+    IntuneMAMOpenLocationBox = 1<<6,
+    IntuneMAMOpenLocationIManage = 1<<7,
+    IntuneMAMOpenLocationEgnyte = 1<<8
 };
 
 // IntuneMAMNotificationPolicyAllow - All notifications for the managed user should be allowed
@@ -53,25 +57,13 @@ __attribute__((visibility("default")))
 @property (readonly) BOOL isPINRequired;
 
 
-// TRUE if the management policy allows applications to save managed files to the account accountName
-// in the given location. Applications should check this policy and if FALSE should disable any UI
-// which allows users to save managed documents to this account in this location.
-// If the accountName for the location is unknown, set this argument to nil. 
-- (BOOL) isSaveToAllowedForLocation: (IntuneMAMSaveLocation) location withAccountName: (NSString*_Nullable) accountName;
-
-// TRUE if the management policy allows applications to save managed files to the accountId
+// TRUE if the management policy allows applications to save managed files to the Entra object ID
 // in the given location. Applications should check this policy and if FALSE should disable any UI
 // which allows users to save managed documents to this account in this location.
 // If the accountId for the location is unknown, set this argument to nil.
 - (BOOL) isSaveToAllowedForLocation: (IntuneMAMSaveLocation) location withAccountId: (NSString*_Nullable) accountId;
 
-// TRUE if the management policy allows applications to open files from the account accountName into
-// the managed app. Applications should check this policy and if FALSE should disabled any UI which
-// allows users to open documents from this account and location into the managed app.
-// If the accountName for the location is unknown, set this argument to nil.
-- (BOOL) isOpenFromAllowedForLocation: (IntuneMAMOpenLocation) location withAccountName: (NSString* _Nullable) accountName;
-
-// TRUE if the management policy allows applications to open files from the account accountId into
+// TRUE if the management policy allows applications to open files from the account Entra object ID into
 // the managed app. Applications should check this policy and if FALSE should disabled any UI which
 // allows users to open documents from this account and location into the managed app.
 // If the accountId for the location is unknown, set this argument to nil.
@@ -79,22 +71,9 @@ __attribute__((visibility("default")))
 
 // Returns a dictionary mapping of all the IntuneMAMSaveLocations and whether each is allowed to have
 // data saved to it. Both the IntuneMAMSaveLocation keys and the BOOL allowed value are wrapped in
-// NSNumbers. Calling this is the same as calling isSaveToAllowedForLocation:withAccountName: for each
-// IntuneMAMSaveLocation in the enum.
-- (NSDictionary<NSNumber *, NSNumber *>* _Nonnull) getSaveToLocationsForAccount:(NSString* _Nullable)toAccount;
-
-
-// Returns a dictionary mapping of all the IntuneMAMSaveLocations and whether each is allowed to have
-// data saved to it. Both the IntuneMAMSaveLocation keys and the BOOL allowed value are wrapped in
 // NSNumbers. Calling this is the same as calling isSaveToAllowedForLocation:withAccountId: for each
 // IntuneMAMSaveLocation in the enum.
 - (NSDictionary<NSNumber *, NSNumber *>* _Nonnull) getSaveToLocationsForAccountId:(NSString* _Nullable)toAccountId;
-
-// Returns a dictionary mapping of all the IntuneMAMOpenFromLocations and whether each is allowed to
-// have data opened from it. Both the IntuneMAMOpenLocation keys and the BOOL allowed values are wrapped
-// in NSNumbers. Calling this is the same as calling isOpenFromAllowedForLocation:withAccountName: for
-// each IntuneMAMOpenLocation in the enum.
-- (NSDictionary<NSNumber *, NSNumber *>* _Nonnull) getOpenFromLocationsForAccount:(NSString* _Nullable)fromAccount;
 
 // Returns a dictionary mapping of all the IntuneMAMOpenFromLocations and whether each is allowed to
 // have data opened from it. Both the IntuneMAMOpenLocation keys and the BOOL allowed values are wrapped
@@ -178,9 +157,13 @@ __attribute__((visibility("default")))
 @property (readonly) BOOL isSpotlightIndexingAllowed;
 
 // TRUE if the management policy allows applications to use Siri intents.
-// Multi-Identitity applications should check this policy and if FALSE should block Siri intents.
-// For single identity applications, policy enforcement will be entirely handled by the SDK.
+// Applications should check this policy and if FALSE should block Siri intents.
 @property (readonly) BOOL areSiriIntentsAllowed;
+
+// TRUE if the management policy allows applications to use App Intents.
+// Applications should check this policy and if FALSE should block App Intents
+// containing data or actions for the managed account.
+@property (readonly) BOOL areAppIntentsAllowed;
 
 // FALSE if the management policy blocks sharing via the UIActivityViewController/
 // UIDocumentInteractionViewController.  Returns TRUE otherwise, regardless of whether there are

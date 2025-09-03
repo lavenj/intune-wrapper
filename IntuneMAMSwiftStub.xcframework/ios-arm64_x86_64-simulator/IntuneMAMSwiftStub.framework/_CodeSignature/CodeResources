@@ -6,47 +6,47 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		m2sfa/JUVnh2Tv/Wyhn/aJF1aio=
+		EiybxPpQhxf58IRJRK/fnqLIOCc=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		5pKJpuUoLeKgI9JiibF2Goauf/o=
+		BoU0p0JY8e9saz3yciR37zkGm7g=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ij9c8GbbVX/OtpmCe6znrFUdpJs=
+		yKLnw7hFz9MaV54cM3MDI2VUWBg=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		nUYHPJYL1MuL2J5r18F+DtuYqnM=
+		8Ms1cax37KA9GI3vnYcdSEMDbIw=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ij9c8GbbVX/OtpmCe6znrFUdpJs=
+		yKLnw7hFz9MaV54cM3MDI2VUWBg=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		P6K+wfnS4OvnTjfCi/zLmMcSHLU=
+		kaK3Tvm95sgMgW3oEtyFi7pXXBE=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		5pKJpuUoLeKgI9JiibF2Goauf/o=
+		BoU0p0JY8e9saz3yciR37zkGm7g=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		68KbqhTbD5W0oGJqWVGGrSFxAac=
+		rifjymGV3LgRLaNJL651w6D4p9I=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		HBpSnAepX/qBsyhr1b2k8b5GUtw=
+		G9lm9ZYqT9n5PqAN2ZngzP0uNsA=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		68KbqhTbD5W0oGJqWVGGrSFxAac=
+		rifjymGV3LgRLaNJL651w6D4p9I=
 		</data>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		iw8HDMsNY2kIGEZIvilBYOO+kTQ=
+		NA9DbMoQVMS4ic9L+aE5u4O6MYM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -55,70 +55,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SxpSStbsEjKTRiXC0S2BNacZq0155MPLKkPZVueyO3c=
+			EoCsc6fpwTPDGlfNQXHROpy1tkm3L6iEr0doXBjnnXI=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			of/Ch+rohZLSztVxWLnfhfGv2HWmgL86ifzNYCD2+70=
+			R8RgacRhlXlLyuI8Di38Z3YHAyDRfLCO6maB3dwliZI=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K6+3LxFhUeHgnFlA51s5YbM8gE/cd3ocdsJZ6IPWXGs=
+			IzhqPpJ6FcB68IsU8AKIqtU0JfKh1v2HCTLEWj2tpHc=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			of/Ch+rohZLSztVxWLnfhfGv2HWmgL86ifzNYCD2+70=
+			R8RgacRhlXlLyuI8Di38Z3YHAyDRfLCO6maB3dwliZI=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Mr78hS3pdIZIDm2FoJ4UQvbvA/bbnxDMtG1QyZdERV8=
+			WM5lcz9vq2+sEZjAowLYX+zV80FZsXGYBFHEZNJS2Os=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SxpSStbsEjKTRiXC0S2BNacZq0155MPLKkPZVueyO3c=
+			EoCsc6fpwTPDGlfNQXHROpy1tkm3L6iEr0doXBjnnXI=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aw43XZigTxJ5B9W42zOhOp3DKenYNFpHhHmRhQixjxI=
+			CrhaqK6x0YCPuMStwZrKLqCPEef8GZMHizfXnujveK0=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AuuCBa6ZOJ0omPVxUuutIk9oCfl/srC9jWIkqMcTtFA=
+			OCGdhL7l9slHZnN/daJ04DE0Fcr0HmR3L9i+g/MG7Ug=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aw43XZigTxJ5B9W42zOhOp3DKenYNFpHhHmRhQixjxI=
+			CrhaqK6x0YCPuMStwZrKLqCPEef8GZMHizfXnujveK0=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwiftStub.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mSa94hxTdD+T36bDkXVLpPV0vHiQzLOQzO/FPvllStQ=
+			S+Z7iWokyBkxFqrRjXDhAQPcbfeRSWHoRgTNhCIYWzM=
 			</data>
 		</dict>
 	</dict>
