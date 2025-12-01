@@ -74,7 +74,7 @@
 		</data>
 		<key>Headers/IntuneMAMPolicy.h</key>
 		<data>
-		1ZxDODJA5WXojNdCIwZE7XJP1jM=
+		blNXh9oNEokIuqbRcaSp3X4e0zk=
 		</data>
 		<key>Headers/IntuneMAMPolicyDelegate.h</key>
 		<data>
@@ -110,7 +110,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3TVyauSDAwu3rQhMbCFRvrhbG/I=
+		BCiSeiIsUv28t1u93t39DbQyHWQ=
 		</data>
 		<key>IntuneMAMResources.bundle/ActivityAlertViewController.nib</key>
 		<data>
@@ -139,11 +139,11 @@
 		</dict>
 		<key>IntuneMAMResources.bundle/BlurViewController_iPad.nib</key>
 		<data>
-		wNCFUolqryRC+vudtHn4xLPPoFE=
+		A28HJxqjM9/QRSfcKGKonP5QZ8M=
 		</data>
 		<key>IntuneMAMResources.bundle/BlurViewController_iPhone.nib</key>
 		<data>
-		BH5KGlurn6Bi02NdOCQPPuUA7Xg=
+		rDz//WEKGqdRT4L3pisVfFfVldc=
 		</data>
 		<key>IntuneMAMResources.bundle/DiagnosticAppStatusViewController.nib</key>
 		<data>
@@ -159,7 +159,7 @@
 		</data>
 		<key>IntuneMAMResources.bundle/Info.plist</key>
 		<data>
-		uVKiX8ThVlhiw1CchYoGDEAsPYg=
+		KcSgAroNKPEq5Ecg201z0RUscds=
 		</data>
 		<key>IntuneMAMResources.bundle/MTDComplianceViewController.nib</key>
 		<data>
@@ -195,7 +195,7 @@
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		ryH+ADXMU3kfPE7I/KtmAzrySdI=
+		BCBLfUl0U28frtqumEdWzkxRfqw=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -203,15 +203,15 @@
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		7dxVMf3+AhNQyP06WuBniH54uhc=
+		VOMo8RaLo9xQsPzvYKJzkfVTnn4=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		tRrCxGTbUIxghaycGJwoIO8B/rE=
+		tL34Xd0SKa9s042t51kXEpNxzN4=
 		</data>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeSignature</key>
 		<data>
-		f8x37V8EN/5lIUsHOWJg2UWPV3U=
+		eblUjsfdqz0mYScniX3D+2hJiyI=
 		</data>
 		<key>IntuneMAMResources.bundle/cs.lproj/AppRestrictions.strings</key>
 		<dict>
@@ -705,11 +705,11 @@
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		jEvhUrBSpvPPX1fxcCeqVE8fHJ4=
+		bU1iG0PPFtkLGxzkbI+zq8mRF4c=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		6ukqJEHhvwR8k0TQJqqL3UjLQwM=
+		kpjxm8R8nO7xF6GlfsYDLFHoAtY=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -717,11 +717,11 @@
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		6ukqJEHhvwR8k0TQJqqL3UjLQwM=
+		kpjxm8R8nO7xF6GlfsYDLFHoAtY=
 		</data>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		roNggI7dfmVyFhfCuITWu18p0yw=
+		yb9xk6p4JBTNwpg7/7djjVIzvqs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -925,11 +925,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1ZxDODJA5WXojNdCIwZE7XJP1jM=
+			blNXh9oNEokIuqbRcaSp3X4e0zk=
 			</data>
 			<key>hash2</key>
 			<data>
-			hPmELQoOqNx+t4qN2oSJYp0JGVW6IyOV/67805klHP4=
+			WV4WDTEnOuK7bQVzIvEhE95eYxQYqeZ0L8hMTOjtSZ0=
 			</data>
 		</dict>
 		<key>Headers/IntuneMAMPolicyDelegate.h</key>
@@ -1081,22 +1081,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wNCFUolqryRC+vudtHn4xLPPoFE=
+			A28HJxqjM9/QRSfcKGKonP5QZ8M=
 			</data>
 			<key>hash2</key>
 			<data>
-			7vl/i+9oWvuMDSp5LiOd4jjPYpNfQrz9zcZD5tXV2GM=
+			zu6KEag1+BYkjcGC0nZxlf9p1P2K7pz3530CluTft3k=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/BlurViewController_iPhone.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			BH5KGlurn6Bi02NdOCQPPuUA7Xg=
+			rDz//WEKGqdRT4L3pisVfFfVldc=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ep8vPoYEu4scmLHEFZt691e2fi0631GWC3lhbrL1klk=
+			iPkQi3Gw+7OiRDP1/w02JcvWM5MS4RUAwt0lSBjmpfM=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/DiagnosticAppStatusViewController.nib</key>
@@ -1136,11 +1136,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uVKiX8ThVlhiw1CchYoGDEAsPYg=
+			KcSgAroNKPEq5Ecg201z0RUscds=
 			</data>
 			<key>hash2</key>
 			<data>
-			AYUp8yEl+pSKSPUo35cteRsUbmPftATqy/2Gz5zySu8=
+			9dpsascrX0T4lxNI+aZJu0nxNUvLQyMJzV3AiYUSRCo=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/MTDComplianceViewController.nib</key>
@@ -1235,11 +1235,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ryH+ADXMU3kfPE7I/KtmAzrySdI=
+			BCBLfUl0U28frtqumEdWzkxRfqw=
 			</data>
 			<key>hash2</key>
 			<data>
-			2IgMUj4mDGLU4Foe8QKb4qiU2v8go4+r0qYjXDPShJA=
+			ATV2I1mSaL+Nd5RHf3UV/jtGKg1Pi868TPzcTrbBGM4=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeRequirements</key>
@@ -1257,33 +1257,33 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			7dxVMf3+AhNQyP06WuBniH54uhc=
+			VOMo8RaLo9xQsPzvYKJzkfVTnn4=
 			</data>
 			<key>hash2</key>
 			<data>
-			oCLf66IEqbfl5G49DaNH3QaYSWZG8+qeYAiuURXRR2E=
+			/9906IgHy89POVTNWLhmWq1gQncl2NnNftkE6J2rKDU=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			tRrCxGTbUIxghaycGJwoIO8B/rE=
+			tL34Xd0SKa9s042t51kXEpNxzN4=
 			</data>
 			<key>hash2</key>
 			<data>
-			irn/3prNS8ukJAXuRB+MEsjQuX90tGX36J5XHC3JpOo=
+			vJSWmJgae1r+KyZuSl4tgVuDwn+j8FV2qUTdD7PZ4FM=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/_CodeSignature/CodeSignature</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			f8x37V8EN/5lIUsHOWJg2UWPV3U=
+			eblUjsfdqz0mYScniX3D+2hJiyI=
 			</data>
 			<key>hash2</key>
 			<data>
-			G0MZG52xMhsCi0bolt7Ur5LNs1NM98BXgKcamlZO+sw=
+			gNO8VfpG0w7WSyIWCpEpsztsnKwFPa3fjfAS7pCdo48=
 			</data>
 		</dict>
 		<key>IntuneMAMResources.bundle/cs.lproj/AppRestrictions.strings</key>
@@ -2003,22 +2003,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			jEvhUrBSpvPPX1fxcCeqVE8fHJ4=
+			bU1iG0PPFtkLGxzkbI+zq8mRF4c=
 			</data>
 			<key>hash2</key>
 			<data>
-			PGmLQGrUunD6K8ScVrOYaABpSdwsVIUoHaoFdY2jPd4=
+			OKjuqSKYoLuD25tTC5UYlCZrT/E4zRknvLf1cXQQNC4=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6ukqJEHhvwR8k0TQJqqL3UjLQwM=
+			kpjxm8R8nO7xF6GlfsYDLFHoAtY=
 			</data>
 			<key>hash2</key>
 			<data>
-			N9dfNxU1mfegk+Bscp1tuQZgPWMHQ7kWCtWf8Z9d9iQ=
+			NrSPuWlEaXJjJxuytuWubXtCr/3IeAiahOQEahOwgQA=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -2036,22 +2036,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			6ukqJEHhvwR8k0TQJqqL3UjLQwM=
+			kpjxm8R8nO7xF6GlfsYDLFHoAtY=
 			</data>
 			<key>hash2</key>
 			<data>
-			N9dfNxU1mfegk+Bscp1tuQZgPWMHQ7kWCtWf8Z9d9iQ=
+			NrSPuWlEaXJjJxuytuWubXtCr/3IeAiahOQEahOwgQA=
 			</data>
 		</dict>
 		<key>Modules/IntuneMAMSwift.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			roNggI7dfmVyFhfCuITWu18p0yw=
+			yb9xk6p4JBTNwpg7/7djjVIzvqs=
 			</data>
 			<key>hash2</key>
 			<data>
-			tWe39clM/Tkf+3JPsZib2xfmX006yob3WlCpiY8Jl80=
+			6herEWqdUg+db3cWFkBsq5ml4kF4cam4sI5knpbcVxI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

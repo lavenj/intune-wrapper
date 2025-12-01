@@ -1,34 +1,21 @@
-# iOS Microsoft Intune Wrapper
-This repository is a selective mirror of the following Microsoft Intune Github repositories:
+# Microsoft Intune App SDK for iOS 
 
-* [https://github.com/msintuneappsdk/ms-intune-app-sdk-ios](https://github.com/msintuneappsdk/ms-intune-app-sdk-ios)
+Version [20.9.0](https://github.com/microsoftconnect/ms-intune-app-sdk-ios/releases)
 
-The purpose of this repository is to store the XCFrameworks that we *(AlphaSense)* need to integrate with and have them available as downloadable zip archives so that we can use them as a `.binaryTarget()` in a Swift Package. See [Releases](./releases) for available versions.
+NOTE: We only support Intune App SDK version 19.0.0+ We recommend always staying up to date with the latest version.
 
-**Please observe** that we will remove zip archives in the downloads folder on a case-by-case basis and that you shouldn't rely on this repository for your applications. Hopefully Microsoft will update their [ms-intune-app-sdk-ios](https://github.com/msintuneappsdk/ms-intune-app-sdk-ios) repository to provide zip archives for their respective relases in the future. That update will make this repository deprecated and no longer necessary.
+See [release notes](https://github.com/microsoftconnect/ms-intune-app-sdk-ios/releases) for more information. GitHub users can recieve email notifications for new releases to this repo by clicking on **Releases only** from the "Watch" drop-down menu in the upper right-hand corner.
 
-## Checksums
+The Microsoft Intune App SDK for iOS enables data protection features and mobile app management via Microsoft Intune.
 
-  | Framework                                     | SHA256 Checksum                                                  |
-  |-----------------------------------------------|------------------------------------------------------------------|
-  | IntuneMAMStatic.xcframework.zip               | `66745f5b54dea97fa76ac1ac88fbffaa1f6f2bed4dfe0115484c79976a768a12` |
-  | IntuneMAMSwift.xcframework.zip                | `962e029223bf7320ba2aec26997d74bd187eff7bfa3cde7c9f85cc1a47f0a488` |
-  | IntuneMAMSwiftStub.xcframework.zip            | `12ae74f5b0a05bde0dd9e19092c25838478b6ac8acc5b7dda92033a16b2e19eb` |
-  | IntuneMAMTelemetry.xcframework.zip            | `ccdf43e3e5f98f48e86167465f245f87e26d6f7eca5a5a156bbe0574d4f9b659` |
-  | libIntuneMAMSwift.xcframework.zip             | `1294445f95d4fccf5a77fdb8e7285b30537ad391351eec461472cf5ddc559f30` |
-  | libIntuneMAMSwiftFileProvider.xcframework.zip | `769d600f28499d5d2f335390980ea0f6d8a041f658aa251808a95a6a0f47ca84` |
+Before you install and use Microsoft Intune App SDK for iOS you **must**:
+* Review the [Microsoft License Terms Intune App SDK for iOS](https://github.com/microsoftconnect/ms-intune-app-sdk-ios/blob/master/Microsoft%20License%20Terms%20Intune%20App%20SDK%20for%20iOS.pdf). Print and retain a copy of the license terms for your records. By downloading and using Intune App SDK for iOS, you agree to such license terms.  If you do not accept them, do not use the software.
+* Review the [Microsoft Intune Privacy Statement](https://learn.microsoft.com/legal/intune/microsoft-intune-privacy-statement) for information on the privacy policy of the Intune App SDK for iOS.
 
+See the [Intune App SDK iOS Developer Guide](https://learn.microsoft.com/mem/intune/developer/app-sdk-ios) on how to integrate the SDK into your iOS app.
 
-## Package.swift snippet
-
-```
-	targets: [
-		...,
-		.binaryTarget(
-			name: "IntuneMAMSwift",
-			url: "https://github.com/as-ahard/intune-wrapper/releases/download/v20.7.0/IntuneMAMSwift.xcframework.zip",
-			checksum: "962e029223bf7320ba2aec26997d74bd187eff7bfa3cde7c9f85cc1a47f0a488"
-		),
-		...
-	]
-```
+Supported SDK, Xcode and iOS versions:
+| Supported Intune SDK Version  | Supported iOS Versions       | Supported Xcode Version        | Support Scope                                                 |
+| ----------------------------- | ---------------------------- | -----------------------------  | ------------------------------------------------------------- |
+| 20.0.0+                       | 16+                          | 16                             | Main release branch - supports all feature work and bug fixes | 
+| 19.0.0+                       | 15+                          | 15 (latest minor version)      | High-priority security fixes only                             |
